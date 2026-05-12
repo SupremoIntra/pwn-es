@@ -2,6 +2,7 @@
 #USO GADGET -> per evitare che la rop chain venga interpretata come il ret addr
 #  -> shifto lo stack
 
+#POSSO RISOLVERLO CON SCRIPT UNIVERSALE
 
 #IMPORTANTE -> alla fine eseguo e sempre in interactive faccio cat /flag, poi lo faccio ancora dopo nel terminale
 from pwn import *
